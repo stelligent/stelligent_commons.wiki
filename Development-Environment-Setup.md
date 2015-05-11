@@ -1,4 +1,6 @@
 ### Option 1: Create an EC2 instance.
+This creates a development environment on AWS EC2 that runs Ruby, Git among other necessary resources.
+
 1. Login to AWS Console. 
 2. Create a EC2 key pair, if you do not have one.
 3. Go to CloudFormation and create a new stack with the this [template](https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json), providing the KeyPair name from step 2. 
