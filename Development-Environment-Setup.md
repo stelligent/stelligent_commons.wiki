@@ -1,3 +1,9 @@
+**Note**: Once you have an environment with the AWS CLI installed, supply the tool with your AWS credentials and preferences with the following command:
+
+```
+aws configure
+```
+
 ### Option 1: Create an EC2 instance.
 This creates a development environment on AWS EC2 that runs Ruby, Git among other necessary resources.
 
