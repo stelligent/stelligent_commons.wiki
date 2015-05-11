@@ -10,7 +10,7 @@ ssh -i /path/to/keyname.pem ubuntu@<public-ip>
 
 Alternatively, if you have AWS CLI installed locally, you can launch the stack with the following command:
 ```
-aws cloudformation create-stack --stack-name <name_your_stack> --template-body "`curl https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json`" --region <region_with_your_key --parameters ParameterKey=KeyName,ParameterValue=<your_key_name>
+aws cloudformation create-stack --stack-name <name_your_stack> --template-body "`curl https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json`" --region <region_with_your_key> --parameters ParameterKey=KeyName,ParameterValue=<your_key_name>
 ```
 You can get the URL output once it is complete with the following command:
 ```
