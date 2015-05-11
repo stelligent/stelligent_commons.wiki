@@ -1,9 +1,34 @@
-## Option 1: Create an ec2 instance.
+### Option 1: Create an EC2 instance.
+1. Login to AWS Console. 
+2. Create a EC2 key pair, if you do not have one.
+3. Go to CloudFormation and create a new stack with the this [template](https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json), providing the KeyPair name from step 2. 
+4. Once complete, check the Outputs tab for the URL value. It will be the public IP address of your new instance.
+5. Log in to your new instance with the following command:
+```
+ssh -i /path/to/keyname.pem ubuntu@<public-ip>
+```
 
-## Option 2: Create a local vagrant box.
+Alternatively, if you have AWS CLI installed locally, you can launch the stack with the following command:
+```
+aws cloudformation create-stack --stack-name <name_your_stack> --template-body "`curl https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json`" --region <region_with_your_key --parameters ParameterKey=KeyName,ParameterValue=<your_key_name>
+```
+You can get the URL output once it is complete with the following command:
+```
+aws cloudformation describe-stacks --stack-name <name_of_your_stack>
+```
 
-## Option 3: Install AWS CLI and Ruby locally.
-### This option is not recommended. 
+### Option 2: Create a local vagrant box.
+
+Follow the steps provided [here](https://github.com/stelligent/stelligent_commons/tree/master/local_dev_box).
+
+Once you are logged into your vagrant box, you can install the AWS CLI with:
+```
+sudo apt-get install awscli
+```
+
+
+### Option 3: Install AWS CLI and Ruby locally.
+**This option is not recommended.**
 
 However, if you only need the AWS CLI: [Follow these instructions](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html).
 
