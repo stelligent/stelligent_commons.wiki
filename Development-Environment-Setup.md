@@ -1,5 +1,3 @@
-# Development Environment Setup
-
 ## Option 1: Create an ec2 instance.
 
 ## Option 2: Create a local vagrant box.
