@@ -8,7 +8,7 @@ aws configure
 This creates a development environment on AWS EC2 that runs Ruby, Git among other necessary resources.
 
 1. Login to AWS Console. 
-2. Create a EC2 key pair, if you do not have one.
+2. Create a [EC2 Key Pair](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-create-keypair.html), if you do not have one.
 3. Go to CloudFormation and create a new stack with the this [template](https://raw.githubusercontent.com/stelligent/stelligent_commons/master/create_dev_env.json), providing the KeyPair name from step 2. 
 4. Once complete, check the Outputs tab for the URL value. It will be the public IP address of your new instance.
 5. Log in to your new instance with the following command:
