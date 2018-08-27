@@ -34,8 +34,14 @@ Once you are logged into your vagrant box, you can install the AWS CLI with:
 sudo apt-get install awscli
 ```
 
+### Option 3: Use a pre-built Docker image
 
-### Option 3: Install AWS CLI and Ruby locally.
+- Install Docker on host machine
+- Configure git on host machine
+- Set up ssh keys for git authentication in ~/.ssh/
+- Run [this script](https://raw.githubusercontent.com/stelligent/devops_environment/master/start_environment.sh)
+
+### Option 4: Install AWS CLI and Ruby locally.
 **This option is not recommended.**
 
 However, if you only need the AWS CLI: [Follow these instructions](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html).
